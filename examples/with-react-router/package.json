@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@rainbow-me/rainbowkit": "workspace:*",
-    "@react-router/node": "^7.4.1",
+    "@react-router/node": "^7.9.4",
     "@react-router/serve": "^7.4.1",
     "isbot": "^5.1.25",
     "react": "^19.0.0",
